@@ -22,7 +22,7 @@ Each agent lives in `agents/<agent>/`.
 
 | Agent | What it does |
 |---|---|
-| [Lion](agents/lion/) | Guild steward. Reviews pull requests and helps maintain this Guild's skills. |
+| _None yet_ | |
 
 ## License
 
