@@ -16,6 +16,8 @@ These notes are for a coding assistant that helps someone work here.
 - In `SKILL.md`, use only the format's own settings at the top level: `name`, `description`, `license`, `compatibility`, `metadata`, `allowed-tools`. Put the Guild, risk and version under `metadata`, as text.
 - Keep `name` the same as the folder's name.
 - Put test prompts in `evals/evals.json` for a skill and in `evals/cases.yaml` for an agent. The rubric is `evals/rubric.md`.
+- Test a skill as `TESTING.md` says: each prompt with the skill and without it, three runs each. Report the counts as they came out, and say what you did not test.
+- Put requests that should and should not use a skill in `evals/triggers.json`.
 - Do not add an `AGENTS.md`, `CLAUDE.md` or `GEMINI.md` inside `skills/` or `agents/`.
 - Do not change `LICENSE`, `CODEOWNERS` or files under `.github/` unless a person asks.
 - Do not merge a pull request. Only the Lion merges, and only minor changes under the Agentic-ED.org merge policy. A Guild lead decides every other merge. Humans at the Helm.
